@@ -32,7 +32,7 @@ A curated list of awesome things to use when coding for the Swedish market.
 - Validate Swedish Personal Identity Number (personnummer / SSN)
   + [Ruby](https://github.com/c7/personnummer) (well tested)
   + [Ruby](https://github.com/personnummer/ruby)
-  + [JavaScript](https://github.com/svenhedin/swedish-personal-identity-number-validator)
+  + [JavaScript](https://github.com/svenheden/swedish-personal-identity-number-validator)
   + [JavaScript](https://github.com/arokor/pernr)
   + [JavaScript](https://github.com/personnummer/js)
   + [Python](https://github.com/personnummer/python)
@@ -76,7 +76,7 @@ A curated list of awesome things to use when coding for the Swedish market.
 - Retrieve interest and exchange rates from the Swedish central bank
   + [Go](https://github.com/zeeraw/riksbank)
   + [JavaScript / TypeScript](https://github.com/AllRates-Today/riksbank-exchange-rate) (exchange rates only, via the AllRatesToday API)
-- Validate Peppol BIS Billing 3.0 e-invoices (the EN 16949 format Swedish public-sector buyers receive via Peppol)
+- Validate Peppol BIS Billing 3.0 e-invoices (the EN 16931 format Swedish public-sector buyers receive via Peppol)
   + [Node.js CLI / GitHub Action](https://github.com/kalmwerk/peppol-ubl-check) (offline; includes Peppol's organisationsnummer check, not the Swedish SE-R rules)
 
 ## Authentication
@@ -219,4 +219,4 @@ then
 
 ---
 
-[![Build Status](https://app.travis-ci.com/buren/awesome-sweden.svg?branch=master)](https://travis-ci.com/buren/awesome-sweden) passing build means all URLs are 200.
+[![Build Status](https://app.travis-ci.com/buren/awesome-sweden.svg?branch=master)](https://app.travis-ci.com/buren/awesome-sweden) passing build means all URLs are 200.
