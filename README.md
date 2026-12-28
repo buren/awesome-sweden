@@ -138,6 +138,7 @@ A curated list of awesome things to use when coding for the Swedish market.
 
 - [ROT-avdrag calculator](https://github.com/zaragoza-ab/rot-avdrag-calculator) - Interactive 2026 ROT tax deduction calculator (HTML/JS)
 - [RUT-avdrag calculator](https://github.com/zaragoza-ab/rut-avdrag-calculator) - Interactive 2026 RUT tax deduction calculator (HTML/JS)
+- [ROT- och RUT-kalkylator](https://github.com/Frandsenengineering/rot-rut-kalkylator) - Interactive 2026 ROT + RUT tax deduction calculator with yearly caps (single-file HTML/JS, MIT)
 - [Entreprenör verification tool](https://github.com/zaragoza-ab/entreprenor-verification-tool) - 9-step checklist for verifying Swedish construction firms (F-skatt, insurance, ID06, references)
 - [Bygglov checklist](https://github.com/zaragoza-ab/bygglov-checklist-sweden) - Building permit checklist for Swedish kommuner (focused on Skåne)
 - [Personalliggare template](https://github.com/zaragoza-ab/personalliggare-template) - Skatteverket-compliant personnel ledger (HTML form + CSV/JSON schema)
