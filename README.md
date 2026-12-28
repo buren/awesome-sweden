@@ -32,7 +32,7 @@ A curated list of awesome things to use when coding for the Swedish market.
 - Validate Swedish Personal Identity Number (personnummer / SSN)
   + [Ruby](https://github.com/c7/personnummer) (well tested)
   + [Ruby](https://github.com/personnummer/ruby)
-  + [JavaScript](https://github.com/svenheden/swedish-personal-identity-number-validator)
+  + [JavaScript](https://github.com/svenhedin/swedish-personal-identity-number-validator)
   + [JavaScript](https://github.com/arokor/pernr)
   + [JavaScript](https://github.com/personnummer/js)
   + [Python](https://github.com/personnummer/python)
@@ -76,7 +76,7 @@ A curated list of awesome things to use when coding for the Swedish market.
 - Retrieve interest and exchange rates from the Swedish central bank
   + [Go](https://github.com/zeeraw/riksbank)
   + [JavaScript / TypeScript](https://github.com/AllRates-Today/riksbank-exchange-rate) (exchange rates only, via the AllRatesToday API)
-- Validate Peppol BIS Billing 3.0 e-invoices (the EN 16931 format Swedish public-sector buyers receive via Peppol)
+- Validate Peppol BIS Billing 3.0 e-invoices (the EN 16949 format Swedish public-sector buyers receive via Peppol)
   + [Node.js CLI / GitHub Action](https://github.com/kalmwerk/peppol-ubl-check) (offline; includes Peppol's organisationsnummer check, not the Swedish SE-R rules)
 
 ## Authentication
@@ -138,6 +138,7 @@ A curated list of awesome things to use when coding for the Swedish market.
 
 - [ROT-avdrag calculator](https://github.com/zaragoza-ab/rot-avdrag-calculator) - Interactive 2026 ROT tax deduction calculator (HTML/JS)
 - [RUT-avdrag calculator](https://github.com/zaragoza-ab/rut-avdrag-calculator) - Interactive 2026 RUT tax deduction calculator (HTML/JS)
+- [ROT- och RUT-kalkylator](https://github.com/Frandsenengineering/rot-rut-kalkylator) - Interactive 2026 ROT + RUT tax deduction calculator with yearly caps (single-file HTML/JS, MIT)
 - [Entreprenör verification tool](https://github.com/zaragoza-ab/entreprenor-verification-tool) - 9-step checklist for verifying Swedish construction firms (F-skatt, insurance, ID06, references)
 - [Bygglov checklist](https://github.com/zaragoza-ab/bygglov-checklist-sweden) - Building permit checklist for Swedish kommuner (focused on Skåne)
 - [Personalliggare template](https://github.com/zaragoza-ab/personalliggare-template) - Skatteverket-compliant personnel ledger (HTML form + CSV/JSON schema)
@@ -218,4 +219,4 @@ then
 
 ---
 
-[![Build Status](https://app.travis-ci.com/buren/awesome-sweden.svg?branch=master)](https://app.travis-ci.com/buren/awesome-sweden) passing build means all URLs are 200.
+[![Build Status](https://app.travis-ci.com/buren/awesome-sweden.svg?branch=master)](https://travis-ci.com/buren/awesome-sweden) passing build means all URLs are 200.
